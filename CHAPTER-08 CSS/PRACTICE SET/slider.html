@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Slider Animation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .container {
+            background-color: #08b6fb;
+            height: 2px;
+            width: 100vw;
+        }
+
+        .progress {
+            background: red;
+            height: 2px;
+            width: 100vw;
+        }
+
+        header {
+            background-color: #0a0000;
+            color: white;
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: start;
+        }
+
+        li {
+            padding: 10px 20px;
+        }
+
+        li:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .slider {
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .slider-container {
+            display: flex;
+            width: 300vw; /* Three images * 100vw */
+            animation: slide 9s infinite;
+        }
+
+        .slider img {
+            width: 100vw;
+            height: 100vh;
+            object-fit: cover;
+        }
+
+        @keyframes slide {
+            0% { transform: translateX(0); }
+            33% { transform: translateX(-100vw); }
+            66% { transform: translateX(-200vw); }
+            100% { transform: translateX(0); }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="progress"></div>
+    <div class="container">
+        <header>
+            <nav>
+                <ul>
+                    <li>HOME</li>
+                    <li>ABOUT</li>
+                    <li>CONTACT</li>
+                    <li>HELP</li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <div class="slider">
+        <div class="slider-container">
+            <img src="unsplash1.jpg" alt="sample_image1">
+            <img src="unsplash2.jpg" alt="sample_image2">
+            <img src="unsplash3.jpg" alt="sample_image3">
+        </div>
+    </div>
+</body>
+</html>

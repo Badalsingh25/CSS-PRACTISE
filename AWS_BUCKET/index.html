@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books & More.Best Offers!</title>
+    <!-- <link rel="shortcut icon" href="flipcard.png" type="image/x-icon"/> -->
+    <link rel="icon" type="image/x-icon" href="flipcard.png" />
+    
+    <style>
+        
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Aldrich&display=swap');
+
+:root {
+    --main-bg-color: #2874f0;
+  }
+*{
+    margin: 0;
+    padding: 0;
+}
+body {
+    margin: 0;
+    padding: 0;
+}
+/* header{
+    background:var(--main-bg-color);
+    width:100vw;
+    font-family: "Lato", sans-serif;
+    z-index: 1;
+    position:fixed;
+} */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 60px; /* Adjust based on your design */
+    /* background-color: #333;  */
+     color: white;
+    background:var(--main-bg-color);
+    text-align: center;
+    line-height: 39px;
+    z-index: 1000; /* Ensures it stays on top */
+    /* font-family: "Lato", sans-serif; */
+}
+
+/* nav{
+    display:flex;
+} */
+nav {
+    display: flex;
+    justify-content: space-between; /* Pushes elements to the edges */
+    align-items: center;
+    padding: 0 20px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+}
+.logo img{
+    width:88px;
+    padding:0 25px;
+}
+nav ul{
+    height:58px;
+    display:flex;
+    justify-content: flex-start;
+    align-items:center;
+}
+/* .box2 {
+    margin-right: auto;
+    padding:0 175px;
+} */
+.box2 {
+    margin-right: 0; /* Remove fixed margin */
+    padding: 0; /* Remove fixed padding */
+    display: flex;
+    justify-content: center; /* Center items */
+    width: 100%; /* Ensure full width */
+}
+
+.box2 ul {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    justify-content: center;
+    padding: 0;
+}
+
+.box2 ul li {
+    list-style: none;
+    padding: 10px; /* Spacing for touch-friendly UI */
+}
+
+
+nav ul li{
+    list-style:none;
+    padding:0 23px;
+}
+nav ul li a{
+    color:white;
+    text-decoration:none;
+}
+nav ul li :hover{
+    color:#0e0101;
+    font-weight: bolder;
+    text-decoration:underline;
+}
+.search{
+    display: flex;
+  align-items: center;
+}
+.search > input:nth-child(1) {
+    height: 33px;
+    width: 30vw;
+    font-size: 17px;
+    border-radius: 5px;
+    margin:0 12px 0 56px;
+    }
+.search button{
+    font-weight:bolder;
+    font-family: "Lato", sans-serif;   
+}
+.slider{
+    width:80vw;
+    /* margin:12px auto; */
+    margin:70px auto 30px auto;
+    overflow: hidden;
+}
+.card{
+    max-width:91vw;
+    margin:auto;
+    font-family:"Aldrich",sans-serif;
+    font-weight:100;
+    
+}
+.card-item{
+    display:inline-flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 0 17px;
+}
+.lines {
+    display:inline-flex;
+    flex-direction: column;
+    align-items:flex-start;
+    }
+.card h2{
+    font-family: "Aldrich", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+.container{
+    min-height:calc(100vh - 58px - 12vh);
+}
+/* footer{
+    height:12vh;
+    background: var(--main-bg-color);
+    color:white;
+    font-family: "Lato", sans-serif;
+} */
+footer {
+    background-color: #172337;
+    /* background:var(--main-bg-color); */
+    color: #ffffff;
+    padding: 30px 0;
+    font-family: Arial, sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+}
+
+.footer-section h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 5px;
+}
+
+.footer-section ul li a {
+    text-decoration: none;
+    color: #bbbbbb;
+    /* color:black; */
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #00A8E8;
+}
+
+.social-icons a img {
+    width: 30px;
+    margin: 5px;
+    transition: transform 0.3s ease;
+}
+
+.social-icons a:hover img {
+    transform: scale(1.1);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    border-top: 1px solid #2b3a4a;
+}
+
+.flex-all-center{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    padding: 5px 10px;
+  color: white;
+  background: var(--main-bg-color);
+  border: 2px solid white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+.btn:hover {
+    background-color: #0056b3; /* Darker blue */
+    color: white;
+}
+.my-1{
+    margin:5px 0;
+}
+.my-2{
+    margin:26px 0;
+}
+.text-center{
+    text-align: center;
+}
+@media screen and (max-width:1000px){
+    body{
+         background: #E0E0E0;
+         border:4px solid #3E4E60;
+    }
+    header{
+        height:170px;
+        /* height:auto; */
+    }
+    nav{
+        flex-direction: column;
+        align-items: center;
+
+        
+    }
+    .slider{
+        height:50vh;
+    }
+    .search{
+        margin:auto;
+        justify-content: center;
+
+    }
+    .search > input:nth-child(1) {
+        border:2px solid #3E4E60;
+        background:#F8F9FA;
+        margin:12px 16px;
+        font-size: 10px;
+  }
+    .logo{
+        justify-content: center;
+        margin:12px 0;
+    }
+    nav ul{
+        justify-content: center;
+        height:34px;
+    }
+    /* .box2 {
+        padding: 0px 69px;
+        
+    } */
+    .box2 ul {
+        justify-content: center;
+        flex-direction: column; /* Stack items vertically */
+        text-align: center;
+    }
+
+    .box2 ul li {
+        /* padding: 8px 0; */
+        display:flex;
+        justify-content: center;
+        padding: 0px 35px 0px 0px;
+    }
+    
+    .card-item img{
+        width:140px;
+    }
+        .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .footer-section {
+        min-width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .social-icons a img {
+        width: 25px;
+    }
+
+    .footer-bottom {
+        font-size: 12px;
+    }
+} 
+
+ 
+
+    </style>
+</head>
+<body>
+    <header>
+       <nav>
+    <div class="logo">
+        <img src="flipkart.png" alt="flipkart_image">
+    </div>
+    <ul>
+        <li><a href="https://flipkart.com" target="_blank">Home</a></li>
+        <li><a href="https://corporate.flipkart.net/about-us" target="_blank">About</a></li>
+        <li><a href="https://www.flipkart.com/helpcentre" target="_blank">Contact</a></li>
+    </ul>
+</div>
+<div class="search">
+    <input type="text" placeholder="Search for Products, Brands and More">
+    <button class="btn">Search</button>
+</div>
+<div class="box2">
+    <ul>
+        <li><a href="https://www.flipkart.com/account/login" target="_blank">Login</a></li>
+        <li><a href="https://www.flipkart.com/viewcart?exploreMode=true&preference=FLIPKART" target="_blank">Cart</a></li>
+        <li><a href="https://www.flipkart.com/account/?rd=0&link=home_account" target="_blank">Account</a></li>
+
+    </ul>
+   </nav>
+
+</header>
+    
+    <main>
+<div class="container">
+
+    <div class="slider">
+        <img id="displayImage" src="https://picsum.photos/1200/400?shopping, ecommerce" alt="Uploaded Image">
+    </div>
+
+<!-- SECTION-01 -->
+
+    <div class="card">
+    <h2 class="my-2">Join the Cricket fun</h2>
+    
+    <div class="card-item">
+            <img src="https://picsum.photos/160/160?cricket bat"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">Cricket Bats</p>
+        <p class="text-center my-1">Min.20% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+            <img src="https://picsum.photos/160/160?popcorn"  alt="" width="160px">
+        
+    <div class="lines">
+        <p class="text-center my-1">Popcorns</p>
+        <p class="text-center my-1">Min.25% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?furnitures"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Furnitures</p>
+        <p class="text-center my-1">Min.25% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Food Spreads"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Food Spreads</p>
+        <p class="text-center my-1">Min.50% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+
+        <img src="https://picsum.photos/160/160?Yoga Mat"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Yoga Mat</p>
+        <p class="text-center my-1">Min.10% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Tea Powder"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Tea Powder</p>
+        <p class="text-center my-1">Min.5% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Reebok Shoe"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Reebok Shoe</p>
+        <p class="text-center my-1">Min.20% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Wireless Earbud"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Wireless Earbud</p>
+        <p class="text-center my-1">Min.10% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Smart Phones"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Smart Phones</p>
+        <p class="text-center my-1">Min.45% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Laptops"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Laptops</p>
+        <p class="text-center my-1">Min.12% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Smart Watches"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Smart Watches</p>
+        <p class="text-center my-1">Min.15% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Bluetooth Speakers"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Bluetooth Speakers</p>
+        <p class="text-center my-1">Min.20% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Televisions"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Televisions</p>
+        <p class="text-center my-1">Min.50% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Refrigerators"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Refrigerators</p>
+        <p class="text-center my-1">Min.7% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Washing Machine"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Washing Machine</p>
+        <p class="text-center my-1">Min.10% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Air Conditioners"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Air Conditioners</p>
+        <p class="text-center my-1">Min.17% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Microwave Oven"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Microwave Oven</p>
+        <p class="text-center my-1">Min.30% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Kitchen Applications"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Kitchen Applications</p>
+        <p class="text-center my-1">Min.40% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Gaming Consoles"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Gaming Consoles</p>
+        <p class="text-center my-1">Min.70% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?DSLR Cameras"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">DSLR Cameras</p>
+        <p class="text-center my-1">Min.2% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Books"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Books</p>
+        <p class="text-center my-1">Min.4% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="img/dragon.jpeg"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Animation Toy</p>
+        <p class="text-center my-1">Min.10% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+
+
+   <!-- SECTION-02 -->
+
+   <div class="card">
+    <h2 class="my-2">Furniture Sections</h2>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Men's Snickers"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Men's Snickers</p>
+        <p class="text-center my-1">Under $ 999</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Men's Sandals"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Men's Sandals</p>
+        <p class="text-center my-1">Extra 5% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Woman's Sarees"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Woman's Sarees</p>
+        <p class="text-center my-1">Up to 80% off</p>
+        <!-- <p class="text-center my-1">Grab Now!</p> -->
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Wired Earphones"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Wired Earphones</p>
+        <p class="text-center my-1">Min.60% off</p>
+        <p class="text-center my-1">Let' Go!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Domestic Flights"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Domestic Flights</p>
+        <p class="text-center my-1">From $1,099 </p>
+        <p class="text-center my-1">Min.40% off</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Projectors"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Projectors</p>
+        <p class="text-center my-1">Up to 60% off</p>
+        <!-- <p class="text-center my-1">Grab Now!</p> -->
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Laptop Backs"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Laptop Backs</p>
+        <p class="text-center my-1">Min.70% off</p>
+        <!-- <p class="text-center my-1">Grab Now!</p> -->
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Key Holders"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Key Holders</p>
+        <p class="text-center my-1">Up to 90% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Menaso"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">menaso</p>
+        <p class="text-center my-1">Latest Collection</p>
+        <p class="text-center my-1">Fingerslips</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?wrogn"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">WROGN</p>
+        <p class="text-center my-1">55 L Laptop</p>
+        <p class="text-center my-1">Backpack</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?boAt"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">boAt</p>
+        <p class="text-center my-1">Immortal 171 w</p>
+        <p class="text-center my-1">Min.20% off</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Phone(3a) Series"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Phone(3a) Series</p>
+        <p class="text-center my-1">Nothing Phone 2a</p>
+        <p class="text-center my-1">Starts from 37k.</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Air Cooler"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">Air Cooler</p>
+        <p class="text-center my-1">up to 36% off</p>
+        <p class="text-center my-1">Let's Go!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?AsUS ZenoBook"  alt="" width="160px">
+    
+    <div class="lines">
+        <p class="text-center my-1">ASUS ZenoBook</p>
+        <p class="text-center my-1">From 50k.</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+   <!-- SECTION_03 -->
+
+   <h2 class="my-2">GET $400 OFF ON YOUR GROCERIES</h2>
+    
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Sprite"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">New Launches</p>
+        <p class="text-center my-1">Let;s Go</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Beardo Eau De perfum"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">Beardo Eau De</p>
+        <p class="text-center my-1">perfum</p>
+        <p class="text-center my-1">Min. 20% Off</p>
+        <p class="text-center my-1">Let's Go</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?AATA"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">Lowest Price</p>
+        <p class="text-center my-1">5% off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Ariel"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">Ariel</p>
+        <p class="text-center my-1">Min. 20% Off</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Oneplus Mobiles"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">Oneplus Mobiles</p>
+        <p class="text-center my-1">Best Picks</p>
+        <!-- <p class="text-center my-1">Grab Now!</p> -->
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?Gaming Laptops"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">Gaming Laptops</p>
+        <p class="text-center my-1">Top Collection</p>
+        <p class="text-center my-1">Grab Now!</p>
+    </div>
+   </div>
+    <div class="card-item">
+        <img src="https://picsum.photos/160/160?BAJAJ Air Coolers"  alt="" width="160px" >
+    
+    <div class="lines">
+        <p class="text-center my-1">BAJAJ Air Coolers</p>
+        <p class="text-center my-1">New Launches</p>
+        <!-- <p class="text-center my-1">Grab Now!</p> -->
+    </div>
+   </div>
+
+</div>
+</div>
+    </main>
+    <!-- <footer class="flex-all-center">
+        <p >Copyright &copy; Mycart.com</p>
+    </footer> -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>About</h3>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">About Us</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Flipkart Stories</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="#">Payments</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Cancellation & Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-section">
+                <h3>Consumer Policy</h3>
+                <ul>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Privacy</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https:WWW.facebook.com/share/1YPbvtv756/" target="_blank"><img src="facebook.jpg"  alt="Facebook"></a>
+                    <a href="https://x.com/b2_badal_002" target="_blank"><img src="twitter.png" alt="Twitter"></a>
+                    <a href="https://WWW.instagram.com/b2_badal_002" target="_blank"><img src="instagram.png" alt="Instagram"></a>
+                    <a href="https://github.com/Badalsingh25" target="_blank"><img src="github.png" alt="Github"></a>
+                    <a href="https://WWW.linkedin.com/in/badal-singh-767911333" target="_blank"><img src="linkedin.png" alt="Linkedin"></a>
+                    <a href="https://youtube.com/@bikash_vlog-t7h" target="_blank"><img src="youtube.png" alt="YouTube"></a>
+                </div>
+            </div>
+    
+            <div class="footer-section">
+                <h3>100% Secure Payments</h3>
+                <img src="payment1.png" height="50px" width="50px" alt="Secure Payment Methods">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Conditions of Use & Sale   Privacy Notice  Interest-Based Ads</p><br>
+            <p>© 2025 Flipkart Clone. All Rights Reserved.</p>
+        </div>
+    </footer>
+    
+</body>
+</html>

@@ -1,0 +1,11 @@
+#head{
+    background-color: purple;
+    color:bisque;
+    text-align: center;
+}
+.red{
+    background-color:red;
+    color:white;
+    border:2px solid black;
+    
+}

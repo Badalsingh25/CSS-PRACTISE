@@ -1,0 +1,17 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.red{
+    background-color: rgb(152, 142, 56);
+    color: white;
+    
+    
+}
+.green{
+    background-color: rgb(37, 181,190);
+}
+h1{
+    color: blue;
+}

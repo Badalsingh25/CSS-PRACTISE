@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="LOGO.webp" />
+    <title>MediaQuery</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background:powderblue;
+        }
+        .container{
+            display:flex;
+            justify-content:space-between;
+            background: black;
+            color:white;
+            padding:10px;
+        }
+        .left{
+            font-size: 10px;
+            font-weight: bold;
+            background: #ccc;
+            padding: 10px;
+            border-radius: 50%;
+            color:red;
+        }
+        ul{
+            list-style: none;
+            padding:10px 2px;
+        }
+        li{
+            display:inline-grid;
+            padding: 0 10px;
+
+        }
+        .box{
+            background: #f8e1e1;
+            padding: 10px;
+        }
+        @media screen and (min-width: 501px){
+            body{
+                background:red;
+            }
+            .container .left{
+                background: red;
+                color:black;
+                font-size:bold;
+            }
+            li:nth-child(1), li:nth-child(2), li:nth-child(3){
+                color: red;
+                font-size: bold;
+            }
+        }
+        @media screen and (min-width: 1000px){
+            body{
+                background:rgb(3, 255, 37);
+            }
+            .container .left{
+                background: red;
+                color:black;
+                font-size:bold;
+            }
+            li:nth-child(1), li:nth-child(2), li:nth-child(3){
+                color: red;
+                font-size: bold;
+            }
+        }
+        @media screen and (max-width: 500px){
+            body{
+                background:rgb(172, 251, 15);
+            }
+            .container .left{
+                background: red;
+                color:black;
+                font-size:bold;
+            }
+            li:nth-child(1), li:nth-child(2), li:nth-child(3){
+                color: red;
+                font-size: bold;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <header>L</header>
+        </div>
+        <div class="right">
+            <header>
+                <nav>
+                    <ul>
+                        <li>Home</li>
+                        <li>About</li>
+                        <li>Contact</li>
+                    </ul>
+                </nav>
+            </header>
+        </div>
+    </div>
+    <div class="box">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Libero perspiciatis enim quia alias pariatur tempora ipsam animi nostrum odit maiores repudiandae ipsa ullam explicabo vitae exercitationem eum consectetur similique architecto, excepturi sapiente eligendi! Voluptas corporis eveniet blanditiis alias ipsam quibusdam! Officiis maiores consectetur dolor. Veniam quisquam adipisci numquam dignissimos porro tenetur pariatur dicta quam? Sit quo et expedita nesciunt porro eum voluptatem, quibusdam ducimus voluptates, ullam facere dicta pariatur aliquam aut nam culpa. Velit aliquid vero exercitationem sit. Fugit asperiores vero sequi repudiandae. In mollitia possimus quaerat maiores est saepe aperiam, atque molestias itaque, voluptate hic ullam unde debitis dolore?
+    </div>
+</body>
+</html>

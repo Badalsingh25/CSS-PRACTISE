@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation_practice</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            background-color: #08b6fb;
+            height: 2px;
+            width: 100vw;
+            
+        }
+        .progress{
+            background:red;
+            height:2px;
+            width:100vw;
+        }
+        header{
+            background-color: #0a0000;
+            color: white;
+            padding: 10px 0;
+            
+        }
+        nav ul{
+            list-style: none;
+            display: flex;
+            justify-content: start;
+        }
+        li{
+            padding: 10px 20px;
+            
+        }
+        li:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+        .box{
+            height:100vh;
+            width: 100vw;
+            background:blue;
+            display:flex;
+           justify-content: center;
+            align-items: center;
+        }
+        img{
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border:4px solid black;
+            animation:rotate .1s ease-in-out  infinite;
+            
+        }
+         
+        @keyframes rotate{
+            0%{
+               transform:rotate(0deg);
+                
+            }
+            50%{
+                transform:rotate(180deg);
+                
+            }
+           
+            100%{
+                transform:rotate(360deg);
+                
+            }
+            
+        }
+    </style>
+</head>
+<body>
+    <div class="progress"></div>
+    <div class="container">
+    <header>
+        <nav>
+            <ul>
+                <li>HOME</li>
+                <li>ABOUT</li>
+                <li>CONTACT</li>
+                <li>HELP</li>
+            </ul>
+        </nav>
+    </header>
+    <div class="box">
+        <img src="dragon.jpeg" alt="sample_image">
+    </div>
+</div>
+</body>
+</html>
