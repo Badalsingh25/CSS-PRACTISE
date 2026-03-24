@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            display: flex;
+            justify-content: end;
+            background: black;
+            color:white;
+            height:10vh;
+        }
+        ul{
+            padding:14px 15px;
+        }
+        li{
+            text-decoration: none;
+            display:inline-block;
+            padding: 0 15px;
+        }
+        .background-image{
+            width:100vw;
+            height:52vh;
+            background: url(image2.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .short-image{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .short-image .image1,
+        .short-image .image2,
+        .short-image .image3{
+            height:40vh;
+            width:20vw;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+        .image1{
+            background: url(img1.jpg);
+        }
+        .image2{
+            background: url(img2.jpg);
+        }
+        .image3{
+            background: url(img3.jpg);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="background-image"></div>
+
+    <div class="short-image">
+        <div class="image1"></div>
+        <div class="image2"></div>
+        <div class="image3"></div>
+    </div>
+
+</body>
+</html>

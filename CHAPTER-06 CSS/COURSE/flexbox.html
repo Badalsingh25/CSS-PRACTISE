@@ -6,33 +6,32 @@
     <title>Float</title>
     <style>
         .container{
+            height:100vh;
             background:aquamarine;
              display: flex;  
-             flex-direction: row; 
-            flex-wrap:wrap; 
+             /* flex-direction: row;   */
+            flex-wrap:wrap;
             justify-content:center;
-            height:100vh;
             align-items:center;
-            /* align-content:center;            */
+            align-content:center;   
             
         }
         .box1{
             height:233px;
-            /* width:233px; */
+            width:233px;
             background-color: blue;
             border:2px solid black;
             order:4;
-            /* align-self:end; */
+            align-self:end;
             flex-grow:2;
-
-             flex-shrink:inherit;
+            flex-shrink:inherit;
         }
         .box2{
             height:233px;
             width:233px;
             background-color: red;
             border:2px solid black;
-            flex-grow:1;
+            /* flex-grow:1; */
         }
       
 

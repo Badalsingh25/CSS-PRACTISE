@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            background: black;
+            color:white;
+            height:10vh;
+            padding:0 20px;
+            align-items: center;
+        }
+        
+        ul{
+            padding:14px 15px;
+            list-style: none;
+        }
+        li{
+            display:inline-block;
+            padding: 7px 15px;
+        }
+        .background-image{
+            width:100vw;
+            height:52vh;
+            background: url(public/image2.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .short-image{
+            display: flex;
+            justify-content: space-evenly;
+            margin-top: 30px;
+        }
+        .img-card{
+            height:40vh;
+            width:20vw;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .image1{
+            background-image: url(public/img1.jpg);
+        }
+        .image2{
+            background-image: url(public/img2.jpg);
+        }
+        .image3{
+            background-image: url(public/img3.jpg);
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <!-- <div class="logo"></div> -->
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="background-image"></div>
+
+    <div class="short-image">
+        <div class="img-card image1"></div>
+        <div class="img-card image2"></div>
+        <div class="img-card image3"></div>
+    </div>
+
+</body>
+</html>

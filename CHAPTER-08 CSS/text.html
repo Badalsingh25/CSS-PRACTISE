@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .progress-bar{
+            height:3px;
+            width:100vw;
+            background: blue;
+            /* transition: width 1s ease-in-out; */
+        }
+        header{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: black;
+            color:white;
+            height: 10vh;
+            padding:0 20px;
+        }
+        .logo{
+            background: url(public/logo.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            height: 50px;
+            width:120px;
+        }
+        ul{
+            list-style: none;
+            padding:14px 15px;
+
+        }
+        li{
+            display: inline-block;
+            padding:7px 15px;
+        }
+        .slider{
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .img-card{
+            height:25vh;
+            width:70vw;
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .image1{
+            background: url(public/slider1.jpg);
+        }
+        .image2{
+            background: url(public/slider1.jpg);
+        }
+        .image3{
+            background: url(public/slider1.jpg);
+        }
+        .products{
+            background:white;
+            height:auto;
+        }
+    </style>
+</head>
+<body>
+    <div class="progress-bar"></div>
+    
+    <header>
+        <div class="logo"></div>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>Service</li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="slider">
+
+        <div class="img-card image1"></div>
+        <div class="img-card image2"></div>
+        <div class="img-card image3"></div>
+
+    </div>
+
+    <div class="products">
+        <div class="header">Top Deals</div>
+        <div class="product">
+            <div class="product1"></div>
+            <div class="product2"></div>
+            <div class="product3"></div>
+            <div class="product4"></div>
+            <div class="product5"></div>
+            <div class="product6"></div>
+            <div class="product7"></div>
+            <div class="product8"></div>
+        </div>
+    </div>
+    <footer>
+
+    </footer>
+</body>
+</html>

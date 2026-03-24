@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice Set</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            display:flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            background: red;
+            height:100vh;
+
+        }
+        header{
+            font-size: 24px;
+            width:311px;
+            background: white;
+            text-align:center;
+            border:2px solid black;
+        }
+        .content{
+            display:grid;
+            grid-template-columns: repeat(2,140px);
+            gap:30px;
+        }
+        .left, .right{
+            display: flex;
+            flex-direction: column;
+            gap:15px;
+        }
+        button{
+            border: 2px solid black;
+            background-color: white;
+            font-size: 18px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>Website</header>
+        <div class="content">
+            <div class="left">
+                <button>Home</button>
+                <button>Service</button>
+                <button>Help</button>
+                <button>Register</button>
+            </div>
+            <div class="right">
+                <button>About</button>
+                <button>Contact</button>
+                <button>Login</button>
+                <button>SignUp</button>
+            </div>
+        </div>
+        
+    </div>
+</body>
+</html>

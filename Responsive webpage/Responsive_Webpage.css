@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+header {
+  display: flex;
+  justify-content: space-around;
+  background: black;
+  color: white;
+  padding: 10px 20px;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  display: flex;
+}
+li {
+  padding: 7px 15px;
+}
+.container {
+  text-align: center;
+  padding: 20px;
+  background: rgb(177, 13, 133);
+  min-height: 30vh;
+  width: 90%;
+  max-width: 600px;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+#btn {
+  display: block;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: rgb(13, 177, 133);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
